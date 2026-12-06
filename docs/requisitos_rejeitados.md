@@ -1,9 +1,9 @@
-# 6. Requisitos Rejeitados e Reescritos
+# 8. Requisitos Rejeitados e Reescritos
 
 **Projeto:** Reserva de salas da Faculdade
 **Entrega:** E2 — Requisitos e modelação (ficheiro: `docs/requisitos_rejeitados.md`)
 
-## 6.1 Como usámos a IA
+## 8.1 Como usámos a IA
 
 Pedimos a um assistente de IA uma primeira lista de requisitos a partir da visão e do backlog da E1. Cada requisito proposto foi revisto pelo grupo com quatro perguntas:
 
@@ -16,7 +16,7 @@ Se a resposta a alguma pergunta foi "não", o requisito foi **rejeitado** ou **r
 
 ---
 
-## 6.2 Lista de requisitos rejeitados ou reescritos
+## 8.2 Lista de requisitos rejeitados ou reescritos
 
 | # | Requisito proposto pela IA | Decisão | Razão | Versão final |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ Se a resposta a alguma pergunta foi "não", o requisito foi **rejeitado** ou **r
 
 ---
 
-## 6.3 Resumo
+## 8.3 Resumo
 
 | Razão | Requisitos |
 |---|---|
